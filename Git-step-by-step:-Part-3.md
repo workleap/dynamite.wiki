@@ -116,7 +116,7 @@ You can now push your changes from PC1. In the *Push* dialog, uncheck the branch
 
 ![parallel-PC1-5](http://i.imgur.com/903x7a4.png)
 
-The *origin* on Github will now hold changes from both PC1 and PC2:
+The *origin* on Github will now hold changes from both PC1 and PC2, as seen in the picture:
 
 ![parallel-PC1-6](http://i.imgur.com/7CSaRPl.png)
 
