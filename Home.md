@@ -56,12 +56,7 @@ Many of these ideas take their origin in [Microsoft's patterns and practices tea
 * [On the evils of Visual Studio-based deployments](https://github.com/GSoft-SharePoint/Dynamite/wiki/On-the-evils-of-Visual-Studio-based-deployments)
 * [Installing Dynamite's very own PowerShell module](https://github.com/GSoft-SharePoint/Dynamite/wiki/Installing-Dynamite's-very-own-PowerShell-module)
 * [Templating your PowerShell scripts](https://github.com/GSoft-SharePoint/Dynamite/wiki/Templating-your-PowerShell-scripts) thanks to the ```Update-DSPTokens``` command
-* Best practices when deploying and updating your WSP farm solutions
-    * Always strong-name you assemblies, since that's a requirement for all full-trust code being run within SharePoint 
-    * Always open a new PowerShell window after a deployment which updates DLLs in the GAC
-    * Restart OWSTimer.exe so that timer jobs can see the new DLLs as well
-    * In complex BCS scenarios, restarting the search service can also be required
-    * When in Visual Studio, to ensure correct packaging of your WSP solutions, you should always **retract everything from the GAC - i.e. retract all you WSPs responsible for provisioning DLLs.** This ensure that Visual Studio builds your projects with your project-folder-local dependencies instead of unexpectedly loading wrong-version DLLs from the GAC to use as build dependencies.
+* [Best practices when deploying and updating your WSP farm solutions](https://github.com/GSoft-SharePoint/Dynamite/wiki/Best-practices-when-deploying-and-updating-your-WSP-farm-solutions)
 
 ### 3. Making the best of Dynamite: discover its powerful and time-saving utilities
 
