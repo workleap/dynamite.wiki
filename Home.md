@@ -58,6 +58,7 @@ Many of these ideas take their origin in [Microsoft's patterns and practices tea
             * Its only meaning is: "use this specific AssemblyVersion of my dependency" when *building* my own projet
             * At runtime (i.e. once deployed to GAC), your own assemblies will *always* require the same AssemblyVersion'd dependencies be present in the GAC as well
             * So you should always use "SpecificVersion=TRUE" to ensure you don't compile using a rogue-version assembly (otherwise, once you deploy, at runtime you may have "Missing assembly" problems
+
 ### 2. Automate your deployments and upgrades end-to-end with the Dynamite PowerShell Toolkit
 
 * [On the evils of Visual Studio-based deployments](https://github.com/GSoft-SharePoint/Dynamite/wiki/On-the-evils-of-Visual-Studio-based-deployments)
