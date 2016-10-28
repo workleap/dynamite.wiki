@@ -53,9 +53,11 @@ Many of these ideas take their origin in [Microsoft's patterns and practices tea
     * Avoid the pitfalls of full-trust (GAC-based) development scenarios by understanding [the basics of GAC deployments and DLL hell](https://msdn.microsoft.com/en-us/library/ms973843.aspx)
     * Best practices for assembly versioning and dependency management:
         * SharePoint projects (WSP solutions) should keep the same `AssemblyVersion` but update their `AssemblyFileVersion` whenever you plan to release an upgrade
-        * Applying the correct `AssemblyFile`
-        * 
-
+        * Applying the correct `AssemblyFileVersion` should be the responsiblity of your continuous integration build server, to avoid manual versioning errors as much as possible
+        * Don't trust the "Specific Version" parameter when you add a project reference:
+            * Its only meaning is: "use this specific AssemblyVersion of my dependency" when *building* my own projet
+            * At runtime (i.e. once deployed to GAC), your own assemblies will *always* require the same AssemblyVersion'd dependencies be present in the GAC as well
+            * So you should always use "SpecificVersion=TRUE" to ensure you don't compile using a rogue-version assembly (otherwise, once you deploy, at runtime you may have "Missing assembly" problems
 ### 2. Automate your deployments and upgrades end-to-end with the Dynamite PowerShell Toolkit
 
 * [On the evils of Visual Studio-based deployments](https://github.com/GSoft-SharePoint/Dynamite/wiki/On-the-evils-of-Visual-Studio-based-deployments)
@@ -66,11 +68,7 @@ Many of these ideas take their origin in [Microsoft's patterns and practices tea
     * Always open a new PowerShell window after a deployment which updates DLLs in the GAC
     * Restart OWSTimer.exe so that timer jobs can see the new DLLs as well
     * In complex BCS scenarios, restarting the search service can also be required
-    * When in Visual Studio, to ensure correct packaging of your WSP solutions, you should always **retract everything from the GAC - i.e. retract all you WSPs responsible for provisioning DLLs.** This ensure that Visual Studio builds your projects with your project-folder-local dependencies instead of unexpectedly loading 
-    * Don't trust the "Specific Version" parameter when you add a project reference:
-         * Its only meaning is: "use this specific AssemblyVersion of my dependency" when *building* my own projet
-         * At runtime (i.e. once deployed to GAC), your own assemblies will *always* require the same AssemblyVersion'd dependencies be present in the GAC as well
-         * So you should always use "SpecificVersion=TRUE" to ensure you don't compile using a rogue-version assembly (otherwise, once you deploy, at runtime you may have "Missing assembly" problems
+    * When in Visual Studio, to ensure correct packaging of your WSP solutions, you should always **retract everything from the GAC - i.e. retract all you WSPs responsible for provisioning DLLs.** This ensure that Visual Studio builds your projects with your project-folder-local dependencies instead of unexpectedly loading wrong-version DLLs from the GAC to use as build dependencies.
 
 ### 3. Making the best of Dynamite: discover its powerful and time-saving utilities
 
