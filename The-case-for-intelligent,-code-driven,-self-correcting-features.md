@@ -4,7 +4,7 @@ In all SharePoint provisioning activities, you should strive for **idempotence**
 
 > [Wikipedia](https://en.wikipedia.org/wiki/Idempotence): **Idempotence** (/ˌaɪdᵻmˈpoʊtəns/ eye-dəm-poh-təns)[1] is the property of certain operations in mathematics and computer science, that can be applied multiple times without changing the result beyond the initial application.
 
-In other words, applying the same operation a second time should be a no-op.
+In other words, applying the same operation a second (and third) time should be a no-op.
 
 ## Be incremental
 
