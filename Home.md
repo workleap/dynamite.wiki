@@ -1,6 +1,6 @@
 Welcome to the Dynamite wiki!
 
-Make sure you start with readung the **[Dynamite project README](https://github.com/GSoft-SharePoint/Dynamite)** and its **[Quick Start Guide](https://github.com/GSoft-SharePoint/Dynamite#quick-start-guide)**.
+Make sure you start with reading the **[Dynamite project README](https://github.com/GSoft-SharePoint/Dynamite)** and its **[Quick Start Guide](https://github.com/GSoft-SharePoint/Dynamite#quick-start-guide)**.
 
 In this wiki you will find:
 
@@ -73,14 +73,13 @@ Many of these ideas take their origin in [Microsoft's patterns and practices tea
 
 ### 3. Making the best of Dynamite: discover its powerful and time-saving utilities
 
-* Easy logging to the ULS (SharePoint's Unified Logging System) thanks to Dynamite's ILogger
-* Error-free resource management through the IResourceLocator interface
+* Easy logging to the ULS (SharePoint's Unified Logging System) thanks to [Dynamite's `ILogger`](https://github.com/GSoft-SharePoint/Dynamite#d-other-utilities-logging-and-globalization)
+* Error-free resource management through the [`IResourceLocator` interface](https://github.com/GSoft-SharePoint/Dynamite#d-other-utilities-logging-and-globalization)
 * [The case for intelligent, code-driven, self-correcting features](https://github.com/GSoft-SharePoint/Dynamite/wiki/The-case-for-intelligent,-code-driven,-self-correcting-features)
     * E.g. provision your content types and lists programmatically instead of through XML for maximum 
 flexibility during upgrades
     * SharePoint's great upgrade conundrum: what to do with "click-programming" customizations that took place since your last deployment?
-* Promote the isolation and testability of business logic through easily serializable Entities and Dynamite's entity mapping utilities.
-* Centralize your Javascript dependencies to avoid script conflict in your web pages
+* Promote the isolation and testability of business logic through [easily serializable Entities and Dynamite's entity mapping utilities](https://github.com/GSoft-SharePoint/Dynamite#e-the-sharepoint-entity-binder-easy-mappings-from-entities-to-splistitems-and-back).
 
 
 ## Git beginner's guide
