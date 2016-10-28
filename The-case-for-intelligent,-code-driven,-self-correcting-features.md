@@ -78,11 +78,16 @@ Take [Dynamite's provisioning helpers for a spin](https://github.com/GSoft-Share
 
 ## Beware of customizations
 
-Robust deployments take on a whole new meaning when you consider that SharePoint sites are typically 
+Robust deployments take on a whole new meaning when you consider that SharePoint sites have the potential to be modified by their users through "click-programming" if they have sufficient site management permissions. 
 
-Some basic guidelines for your users and dev teams:
+This can lead to great headaches when you attempt to upgrade a SharePoint solution package, since the actual live site has "drifted" from the initial site definition through the accumulation of user customization.
+
+Some basic guidelines for your users and dev teams with regards to this challenge:
+
 * In a collaboration (e.g. team or project sites) context, you should encourage advanced user training so that power users begin customizing their SharePoint space to their liking, thereby maximizing the value of SharePoint's customizability.
     * As a developer, depending on feature re-activation sequences driven by PowerShell makes team site upgrades easier to propagate than traditional SharePoint site-definition-driven approaches
-* In a publishing context (e.g. intranet portals or public web sites), you should strive to **lock down** users' abilities to customize their SharePoint site.
+* In a publishing context (e.g. intranet portals or public web sites), you should strive to **lock down** users' abilities to customize their SharePoint site (through reduced permissions).
     * As a developer, you want to minimize the amount of *reverse engineering of user customizations* that becomes necessary with every upgrade if you want to keep your monolithic provisioning sequence up-to-date
-    * Such large-public-facing sites benefit from the added stability of driving all SharePoint customization actions through coded provisioning sequences instead of power user improvisations 
+    * Such large-audience-facing sites benefit from the added stability of driving all SharePoint customization actions through coded provisioning sequences instead of through the improvisation of its power users
+
+> A takeaway: You should always attempt to train your users in learning the subtleties and possibilities of SharePoint. Their enhanced awareness of SharePoint concepts and constraints will make them better partners in the evolution of your SharePoint solutions.
