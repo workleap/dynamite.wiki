@@ -47,7 +47,7 @@ A typical setup sequence could look like:
 6. Do a bit of extra fiddling in PowerShell to finish farm configuration (e.g. search crawls)
 
 The key points here are:
-* we can re-run this same automated setup sequence an infiti
+* we can re-run this same automated setup sequence an infinite number of times without side effects
 * the exact same sequence is used in dev and in prod
 * feature activation C# code is the main source of provisioning 
 
@@ -75,4 +75,14 @@ Depending on your context, you can use a combination of *Element.xml* modules (m
 ## The Dynamite provisioning helpers, idempotent by design
 
 Take [Dynamite's provisioning helpers for a spin](https://github.com/GSoft-SharePoint/Dynamite#c-using-dynamites-provisioning-utilities) to see how robust idempotent provisioning can make your SharePoint server developer life less stressful.
-   
+
+## Beware of customizations
+
+Robust deployments take on a whole new meaning when you consider that SharePoint sites are typically 
+
+Some basic guidelines for your users and dev teams:
+* In a collaboration (e.g. team or project sites) context, you should encourage advanced user training so that power users begin customizing their SharePoint space to their liking, thereby maximizing the value of SharePoint's customizability.
+    * As a developer, depending on feature re-activation sequences driven by PowerShell makes team site upgrades easier to propagate than traditional SharePoint site-definition-driven approaches
+* In a publishing context (e.g. intranet portals or public web sites), you should strive to **lock down** users' abilities to customize their SharePoint site.
+    * As a developer, you want to minimize the amount of *reverse engineering of user customizations* that becomes necessary with every upgrade if you want to keep your monolithic provisioning sequence up-to-date
+    * Such large-public-facing sites benefit from the added stability of driving all SharePoint customization actions through coded provisioning sequences instead of power user improvisations 
