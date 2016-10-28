@@ -74,5 +74,5 @@ Depending on your context, you can use a combination of *Element.xml* modules (m
 
 ## The Dynamite provisioning helpers, idempotent by design
 
-Take [Dynamite's provisioning helpers for a spin](https://github.com/GSoft-SharePoint/Dynamite#c-using-dynamites-provisioning-utilities) to see how robust idempotent provisioning can make your life less stressful.
+Take [Dynamite's provisioning helpers for a spin](https://github.com/GSoft-SharePoint/Dynamite#c-using-dynamites-provisioning-utilities) to see how robust idempotent provisioning can make your SharePoint server developer life less stressful.
    
