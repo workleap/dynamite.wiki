@@ -187,7 +187,7 @@ When you call ```.Resolve<ISmartService>()``` on the container, it looks up whic
 
 For example, the constructor of may look like ```public MyVerySmartInstance(ILogger log)``` and thus require an instance of ```ILogger```. Once the associated implementation ```CustomULSTraceLogger``` has been looked up, the custom logger constructor may depend itself on another interface, and so on.  This goes on recursively down the chain of constructors. 
 
-Thus, no matter how deep the chain of constructor dependencies go, the container will eventually return a ```MyVerySmaryService``` with its dependencies fully initialized all the way down the chain.
+Thus, no matter how deep the chain of constructor dependencies go, the container will eventually return a ```MyVerySmartService``` with its dependencies fully initialized all the way down the chain.
 
  
 In short, you "locate" your Services through the ```container.Resolve``` method. This is the Service Location pattern.
