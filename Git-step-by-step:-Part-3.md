@@ -74,7 +74,7 @@ Your local *develop* branch is now up-to-date with the version on Github.
 
 ###Working in parallel
 
-Let's imaging that, for some reason, you decide to work in parallel from PC1 and PC2 (so that we can give a further example on how to share your progress with your colleagues).
+Let's imagine that, for some reason, you decide to work in parallel from PC1 and PC2 (so that we can give a further example on how to share your progress with your colleagues).
 
 From PC1 we do a couple of commits locally:
 
