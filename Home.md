@@ -4,6 +4,7 @@ Make sure you start with reading the **[Dynamite project README](https://github.
 
 In this wiki you will find:
 
+* Intro to [SharePoint 101](https://github.com/GSoft-SharePoint/dynamite/wiki/SharePoint-101)
 * Intro to Dynamite: [Building maintanable and modular SharePoint farm solutions with Dynamite](#building-maintanable-and-modular-sharepoint-farm-solutions-with-dynamite)
     * Preamble: [Why Dynamite? Why farm solutions?](#why-dynamite-why-farm-solutions)
     * [1. A modular approach to building SharePoint farm solutions with Dynamite and Autofac](#1-a-modular-approach-to-building-sharepoint-farm-solutions-with-dynamite-and-autofac)
