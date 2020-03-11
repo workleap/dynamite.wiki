@@ -1,5 +1,4 @@
-# SharePoint 101
-Welcome to the SharePoint-101 wiki!
+Welcome to the SharePoint 101 wiki!
 
 Course plan:
 
