@@ -3,9 +3,9 @@ Welcome to the SharePoint 101 wiki!
 Course plan:
 
 ## Basics
-A. [SharePoint - A Bird's Eye View (through click programming)](https://github.com/GSoft-SharePoint/dynamite/wiki/SharePoint-101-A.-SharePoint---A-Bird's-Eye-View-(through-click-programming))
-B. [PowerShell - A SharePoint Admin's Best Friend](https://github.com/GSoft-SharePoint/dynamite/wiki/SharePoint-101-B.-PowerShell---A-SharePoint-Admin's-Best-Friend)
-C. [The SharePoint Development Models (server-side, client-side, apps) & Tools](https://github.com/GSoft-SharePoint/dynamite/wiki/SharePoint-101-C.-The-SharePoint-Development-Models-(server-side,-client-side,-apps)-&-Tools)
+* A. [SharePoint - A Bird's Eye View (through click programming)](https://github.com/GSoft-SharePoint/dynamite/wiki/SharePoint-101-A.-SharePoint---A-Bird's-Eye-View-(through-click-programming))
+* B. [PowerShell - A SharePoint Admin's Best Friend](https://github.com/GSoft-SharePoint/dynamite/wiki/SharePoint-101-B.-PowerShell---A-SharePoint-Admin's-Best-Friend)
+* C. [The SharePoint Development Models (server-side, client-side, apps) & Tools](https://github.com/GSoft-SharePoint/dynamite/wiki/SharePoint-101-C.-The-SharePoint-Development-Models-(server-side,-client-side,-apps)-&-Tools)
 
 ## Server-side development
 D. [Server-side development: Provisioning fields and content types](https://github.com/GSoft-SharePoint/dynamite/wiki/SharePoint-101-D.-Server-side-dev-~-Provisioning-fields-and-content-types)
