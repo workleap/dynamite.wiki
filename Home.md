@@ -40,7 +40,7 @@ Many of these ideas take their origin in [Microsoft's patterns and practices tea
 
 ### 1. A modular approach to building SharePoint farm solutions with Dynamite and Autofac
 
-* [What is Dependency Injection?](https://github.com/GSoft-SharePoint/Dynamite/wiki/What-is-Dependency-Injection%3F)
+* [What is Dependency Injection?](https://github.com/GSoft-SharePoint/dynamite/wiki/Dependency-Injection-101)
     * A quick primer on why Inversion of Control containers and Dependency Injection are "good things"
     * A case for using Constructor Injection for all your classes' dependencies
 * Building your first Module and Service Locator
