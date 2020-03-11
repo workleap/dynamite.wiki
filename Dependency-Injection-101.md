@@ -1,4 +1,4 @@
-##Basic principles
+## Basic principles
 
 When building software components one should always strive for:
 
