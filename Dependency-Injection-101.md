@@ -14,7 +14,7 @@ When building software components one should always strive for:
 
 See [Larman 2004](http://en.wikipedia.org/wiki/GRASP_(object-oriented_design)) for more on responsibility assignment patterns and practices.
 
-##Story time
+## Story time
 
 Once upon a time, Jimmy coded up a nice little static utliity class to help him get the job done:
 
@@ -77,7 +77,7 @@ But then Jimmy discovered that the old ```new Story(title, summary)``` construct
 So Jimmy was sad for a bit, but eventually he fixed it.
 
 
-##Lessons learned
+## Lessons learned
 Jimmy was just following his best intentions, but still he felt frustrated. Jimmy's (contrived) examples lead us to two easy (and slightly oversimplified) conclusions:
 
 * using the ```static``` keyword is often a trap
@@ -86,7 +86,7 @@ Jimmy was just following his best intentions, but still he felt frustrated. Jimm
     * you shouldn't be the one responsible for instantiating your collaborating expert objects
 
 
-##Services vs. "Newables"
+## Services vs. "Newables"
 In the grand scheme of things, most OO classes will fall into one of two categories:
 
 * Services
@@ -101,7 +101,7 @@ In the grand scheme of things, most OO classes will fall into one of two categor
     * Think: Business Entities, Data Transfer Objects (DTO), View Models, Configuration data, etc. 
     * Newables shouldn't have field references to any Service-type class, and ideally they should let other Service-type objects take care of implementing their dynamic behavior.
 
-##Dependency Injection
+## Dependency Injection
 
 Dependency Injection is a pattern for implementing the "collaboration of services" idea above. One form of dependency injection is called Constructor Injection and it goes like this:
 
@@ -173,7 +173,7 @@ var container = new Container(containerBuilder);
 
 This configuration step is often called the "bootstrapping" stage of dependency injection. Once configured, the container becomes responsible for creating **all** Service-type objects. In effect, it becomes the "factory" for all your registered types. The container exposes this "mega-factory" functionality through a pattern called Service Location.
 
-##Service Location
+## Service Location
 The process of dependency injection starts when, in your application code, you make a *type resolution request* to the container by giving it the interface you want to call:
 
 ```
