@@ -158,7 +158,7 @@ var result objectUnderTest.DoSmartStuff(null, true);
 Assert.IsTrue(result.IsSmart);
 ```
 
-##Inversion of Control Containers
+## Inversion of Control Containers
 
 [Inversion of Control](http://martinfowler.com/articles/injection.html#InversionOfControl) in the context of Dependency Injection relates to how the tree-of-collaborating-objects is wired up and configured through a Container object.
 
