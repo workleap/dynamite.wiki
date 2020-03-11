@@ -76,9 +76,9 @@ All of Team Dynamite's projects are hosted on Github. We recommend using Atlassi
 
 * Overview: [Getting started with SourceTree, Git and git-flow](https://github.com/GSoft-SharePoint/Dynamite/wiki/Getting-started-with-SourceTree,-Git-and-git-flow)
 * Git step-by-step:
-    * Part 1: [Cloning a new repo from github.com with SourceTree, initializing gitflow](https://github.com/GSoft-SharePoint/Dynamite/wiki/Git-step-by-step:-Part-1)
-    * Part 2: [Basic local operations - Staging, commiting, branching and merging](https://github.com/GSoft-SharePoint/Dynamite/wiki/Git-step-by-step:-Part-2)
-    * Part 3: [Basic remote operations - Fetching, pulling and pushing](https://github.com/GSoft-SharePoint/Dynamite/wiki/Git-step-by-step:-Part-3)
+    * Part 1: [Cloning a new repo from github.com with SourceTree, initializing gitflow](https://github.com/GSoft-SharePoint/dynamite/wiki/Git-101-~-Part-1)
+    * Part 2: [Basic local operations - Staging, commiting, branching and merging](https://github.com/GSoft-SharePoint/dynamite/wiki/Git-101-~-Part-2)
+    * Part 3: [Basic remote operations - Fetching, pulling and pushing](https://github.com/GSoft-SharePoint/dynamite/wiki/Git-101-~-Part-3)
 * More Git topics: 
     * [Using gitflow for feature branches, releases and hotfixes](http://danielkummer.github.io/git-flow-cheatsheet/)
     * [The stash is your best friend](https://git-scm.com/book/en/v1/Git-Tools-Stashing)
